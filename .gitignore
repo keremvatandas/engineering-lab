@@ -1,0 +1,50 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.key
+*.p12
+*.pfx
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python environments, caches and builds
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Go binaries and local workspaces
+bin/
+*.exe
+*.test
+go.work
+go.work.sum
+**/benchmarks/go/eventbench
+
+# Coverage, profiling and logs
+.coverage
+.coverage.*
+htmlcov/
+coverage.out
+coverage.html
+*.prof
+*.pprof
+*.log
+
+# Keep published summaries and small fixtures under version control.
+**/benchmarks/results/local/
+**/benchmarks/events.ndjson
